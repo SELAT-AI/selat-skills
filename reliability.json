@@ -1,6 +1,6 @@
 {
   "schema": "selat-reliability/v1",
-  "generatedAt": "2026-12-31T05:10:27.492Z",
+  "generatedAt": "2026-12-31T13:56:32.365Z",
   "method": "selat-pay --probe-only (free live-402 quote; no paid call)",
   "router": "https://router.selat.ai",
   "summary": {
@@ -14,7 +14,7 @@
       "name": "account-intel",
       "rail": "mixed",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "X/Twitter profile — SELAT Twitter API (x402 via Circle Gateway)",
@@ -26,7 +26,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 1476,
+          "latencyMs": 1204,
           "error": null
         },
         {
@@ -39,7 +39,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 805,
+          "latencyMs": 790,
           "error": null
         },
         {
@@ -52,7 +52,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 815,
+          "latencyMs": 824,
           "error": null
         },
         {
@@ -65,7 +65,7 @@
           "reachable": true,
           "livePriceUsd": 0.007,
           "withinCap": true,
-          "latencyMs": 979,
+          "latencyMs": 900,
           "error": null
         },
         {
@@ -76,9 +76,9 @@
           "url": "https://mpp.orthogonal.com/scrapecreators/v1/youtube/search?query=test",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.00188,
+          "livePriceUsd": 0.001974,
           "withinCap": true,
-          "latencyMs": 989,
+          "latencyMs": 927,
           "error": null
         },
         {
@@ -89,9 +89,9 @@
           "url": "https://brave.mpp.paywithlocus.com/brave/news-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.035,
+          "livePriceUsd": 0.03675,
           "withinCap": true,
-          "latencyMs": 1181,
+          "latencyMs": 1116,
           "error": null
         }
       ]
@@ -100,7 +100,7 @@
       "name": "comprehensive-enrichment",
       "rail": "MPP on Tempo",
       "status": "degraded",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "person enrichment — Apollo people-enrichment (MPP on Tempo)",
@@ -110,9 +110,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 1112,
+          "latencyMs": 1153,
           "error": null
         },
         {
@@ -123,9 +123,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 1120,
+          "latencyMs": 1148,
           "error": null
         },
         {
@@ -136,9 +136,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 973,
+          "latencyMs": 979,
           "error": null
         },
         {
@@ -149,9 +149,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 934,
+          "latencyMs": 937,
           "error": null
         },
         {
@@ -162,9 +162,9 @@
           "url": "https://clado.mpp.paywithlocus.com/clado/contacts",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.043,
+          "livePriceUsd": 0.04515,
           "withinCap": true,
-          "latencyMs": 1088,
+          "latencyMs": 1083,
           "error": null
         },
         {
@@ -177,7 +177,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 772,
+          "latencyMs": 769,
           "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/search"
         },
         {
@@ -188,9 +188,9 @@
           "url": "https://mpp.orthogonal.com/company-enrich/companies/enrich?domain=example.com",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.0098,
+          "livePriceUsd": 0.01029,
           "withinCap": true,
-          "latencyMs": 1026,
+          "latencyMs": 916,
           "error": null
         },
         {
@@ -201,9 +201,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/domain-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 946,
+          "latencyMs": 977,
           "error": null
         },
         {
@@ -214,9 +214,9 @@
           "url": "https://diffbot-kg.mpp.paywithlocus.com/diffbot-kg/enhance",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.035,
+          "livePriceUsd": 0.03675,
           "withinCap": true,
-          "latencyMs": 1099,
+          "latencyMs": 1218,
           "error": null
         },
         {
@@ -229,7 +229,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 798,
+          "latencyMs": 786,
           "error": "no x402 or MPP challenge detected at https://firecrawl.mpp.tempo.xyz/v1/extract"
         },
         {
@@ -242,7 +242,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 893,
+          "latencyMs": 778,
           "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/findSimilar"
         },
         {
@@ -255,7 +255,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 1192,
+          "latencyMs": 757,
           "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/search"
         }
       ]
@@ -264,7 +264,7 @@
       "name": "email-campaign",
       "rail": "MPP on Tempo",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "discover 10 companies by industry and size — Fiber (MPP on Tempo)",
@@ -274,9 +274,9 @@
           "url": "https://mpp.orthogonal.com/fiber/v1/company-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.01962,
+          "livePriceUsd": 0.020601,
           "withinCap": true,
-          "latencyMs": 831,
+          "latencyMs": 1187,
           "error": null
         },
         {
@@ -287,9 +287,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/domain-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 1024,
+          "latencyMs": 1074,
           "error": null
         },
         {
@@ -300,9 +300,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 936,
+          "latencyMs": 959,
           "error": null
         },
         {
@@ -313,9 +313,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 946,
+          "latencyMs": 982,
           "error": null
         },
         {
@@ -326,9 +326,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 1051,
+          "latencyMs": 1038,
           "error": null
         },
         {
@@ -339,9 +339,9 @@
           "url": "https://mpp.orthogonal.com/company-enrich/companies/enrich?domain=example.com",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.0098,
+          "livePriceUsd": 0.01029,
           "withinCap": true,
-          "latencyMs": 923,
+          "latencyMs": 855,
           "error": null
         }
       ]
@@ -350,7 +350,7 @@
       "name": "enrich-waterfall",
       "rail": "mixed",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "person cross-check — Apollo people enrichment (MPP on Tempo)",
@@ -360,9 +360,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 914,
+          "latencyMs": 1016,
           "error": null
         },
         {
@@ -373,9 +373,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 927,
+          "latencyMs": 939,
           "error": null
         },
         {
@@ -386,9 +386,9 @@
           "url": "https://mpp.orthogonal.com/scrapecreators/v1/linkedin/profile?url=test",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.00188,
+          "livePriceUsd": 0.001974,
           "withinCap": true,
-          "latencyMs": 859,
+          "latencyMs": 861,
           "error": null
         },
         {
@@ -399,9 +399,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/combined-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.023,
+          "livePriceUsd": 0.02415,
           "withinCap": true,
-          "latencyMs": 918,
+          "latencyMs": 942,
           "error": null
         },
         {
@@ -412,9 +412,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/org-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 1010,
+          "latencyMs": 933,
           "error": null
         },
         {
@@ -425,9 +425,9 @@
           "url": "https://mpp.orthogonal.com/company-enrich/companies/enrich?domain=example.com",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.0098,
+          "livePriceUsd": 0.01029,
           "withinCap": true,
-          "latencyMs": 919,
+          "latencyMs": 852,
           "error": null
         },
         {
@@ -438,7 +438,7 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/org-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
           "latencyMs": 988,
           "error": null
@@ -451,9 +451,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 987,
+          "latencyMs": 944,
           "error": null
         },
         {
@@ -464,9 +464,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 923,
+          "latencyMs": 939,
           "error": null
         },
         {
@@ -479,7 +479,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 784,
+          "latencyMs": 776,
           "error": null
         },
         {
@@ -490,9 +490,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/job-postings",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 941,
+          "latencyMs": 954,
           "error": null
         },
         {
@@ -503,9 +503,9 @@
           "url": "https://brave.mpp.paywithlocus.com/brave/news-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.035,
+          "livePriceUsd": 0.03675,
           "withinCap": true,
-          "latencyMs": 1039,
+          "latencyMs": 1065,
           "error": null
         },
         {
@@ -516,9 +516,9 @@
           "url": "https://brave.mpp.paywithlocus.com/brave/news-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.035,
+          "livePriceUsd": 0.03675,
           "withinCap": true,
-          "latencyMs": 945,
+          "latencyMs": 921,
           "error": null
         },
         {
@@ -529,9 +529,9 @@
           "url": "https://diffbot-kg.mpp.paywithlocus.com/diffbot-kg/enhance",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.035,
+          "livePriceUsd": 0.03675,
           "withinCap": true,
-          "latencyMs": 1027,
+          "latencyMs": 1075,
           "error": null
         },
         {
@@ -542,9 +542,9 @@
           "url": "https://clado.mpp.paywithlocus.com/clado/contacts",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.143,
+          "livePriceUsd": 0.15015,
           "withinCap": true,
-          "latencyMs": 1021,
+          "latencyMs": 1039,
           "error": null
         },
         {
@@ -555,9 +555,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/people-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.005,
+          "livePriceUsd": 0.00525,
           "withinCap": true,
-          "latencyMs": 1021,
+          "latencyMs": 1055,
           "error": null
         },
         {
@@ -568,9 +568,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 1024,
+          "latencyMs": 1032,
           "error": null
         }
       ]
@@ -579,7 +579,7 @@
       "name": "financial-intel",
       "rail": "mixed",
       "status": "degraded",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "spot price — Alchemy (x402 via Circle Gateway)",
@@ -591,7 +591,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 643,
+          "latencyMs": 691,
           "error": "no x402 or MPP challenge detected at https://x402.alchemy.com/prices/v1/tokens/by-symbol?symbols=ETH"
         },
         {
@@ -602,9 +602,9 @@
           "url": "https://coingecko.mpp.paywithlocus.com/coingecko/coins-markets",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.06,
+          "livePriceUsd": 0.063,
           "withinCap": true,
-          "latencyMs": 1041,
+          "latencyMs": 1111,
           "error": null
         },
         {
@@ -615,9 +615,9 @@
           "url": "https://alphavantage.mpp.paywithlocus.com/alphavantage/global-quote",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 1057,
+          "latencyMs": 1219,
           "error": null
         },
         {
@@ -628,9 +628,9 @@
           "url": "https://api.nansen.ai/api/v1/smart-money/holdings",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.05,
+          "livePriceUsd": 0.0525,
           "withinCap": true,
-          "latencyMs": 1076,
+          "latencyMs": 1085,
           "error": null
         },
         {
@@ -643,7 +643,7 @@
           "reachable": true,
           "livePriceUsd": 0.007,
           "withinCap": true,
-          "latencyMs": 914,
+          "latencyMs": 920,
           "error": null
         }
       ]
@@ -652,7 +652,7 @@
       "name": "find-twitter-influencers",
       "rail": "mixed",
       "status": "degraded",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "brand context by name — Apollo org search (MPP on Tempo)",
@@ -662,9 +662,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/org-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 1025,
+          "latencyMs": 1053,
           "error": null
         },
         {
@@ -675,9 +675,9 @@
           "url": "https://mpp.orthogonal.com/company-enrich/companies/enrich?domain=example.com",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.0098,
+          "livePriceUsd": 0.01029,
           "withinCap": true,
-          "latencyMs": 894,
+          "latencyMs": 909,
           "error": null
         },
         {
@@ -690,7 +690,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 728,
+          "latencyMs": 767,
           "error": "no x402 or MPP challenge detected at https://exa.mpp.tempo.xyz/search"
         },
         {
@@ -703,7 +703,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 776,
+          "latencyMs": 786,
           "error": null
         },
         {
@@ -716,7 +716,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 750,
+          "latencyMs": 764,
           "error": null
         }
       ]
@@ -725,7 +725,7 @@
       "name": "gtm-enrichment-deep",
       "rail": "MPP on Tempo",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "professional identity — Apollo people enrichment (MPP on Tempo)",
@@ -735,9 +735,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 1032,
+          "latencyMs": 1035,
           "error": null
         },
         {
@@ -748,9 +748,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 1007,
+          "latencyMs": 1029,
           "error": null
         },
         {
@@ -761,9 +761,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/org-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 937,
+          "latencyMs": 926,
           "error": null
         }
       ]
@@ -772,7 +772,7 @@
       "name": "gtm-enrichment-smart",
       "rail": "MPP on Tempo",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "person and company core — Hunter combined enrichment (MPP on Tempo)",
@@ -782,9 +782,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/combined-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.023,
+          "livePriceUsd": 0.02415,
           "withinCap": true,
-          "latencyMs": 924,
+          "latencyMs": 979,
           "error": null
         },
         {
@@ -795,9 +795,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 994,
+          "latencyMs": 973,
           "error": null
         },
         {
@@ -808,9 +808,9 @@
           "url": "https://mpp.orthogonal.com/company-enrich/companies/enrich?domain=example.com",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.0098,
+          "livePriceUsd": 0.01029,
           "withinCap": true,
-          "latencyMs": 853,
+          "latencyMs": 870,
           "error": null
         }
       ]
@@ -819,7 +819,7 @@
       "name": "lead-enrichment",
       "rail": "MPP on Tempo",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "derive work-email candidate — Hunter email finder (MPP on Tempo)",
@@ -829,9 +829,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-finder",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 937,
+          "latencyMs": 946,
           "error": null
         },
         {
@@ -842,9 +842,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 953,
+          "latencyMs": 1008,
           "error": null
         },
         {
@@ -855,9 +855,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 1089,
+          "latencyMs": 1060,
           "error": null
         },
         {
@@ -868,9 +868,9 @@
           "url": "https://clado.mpp.paywithlocus.com/clado/contacts",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.103,
+          "livePriceUsd": 0.10815,
           "withinCap": true,
-          "latencyMs": 1030,
+          "latencyMs": 1068,
           "error": null
         },
         {
@@ -881,9 +881,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 1002,
+          "latencyMs": 939,
           "error": null
         }
       ]
@@ -892,7 +892,7 @@
       "name": "perplexity-search",
       "rail": "x402 on Base",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "web search — Perplexity /search (x402 on Base)",
@@ -902,9 +902,9 @@
           "url": "https://pplx.x402.paysponge.com/search",
           "mode": "routed-x402",
           "reachable": true,
-          "livePriceUsd": 0.01,
+          "livePriceUsd": 0.0105,
           "withinCap": true,
-          "latencyMs": 1782,
+          "latencyMs": 1241,
           "error": null
         }
       ]
@@ -913,7 +913,7 @@
       "name": "person-lookup",
       "rail": "MPP on Tempo",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "five-result public professional search — Apollo people-search (MPP on Tempo)",
@@ -923,9 +923,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/people-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.005,
+          "livePriceUsd": 0.00525,
           "withinCap": true,
-          "latencyMs": 1035,
+          "latencyMs": 1210,
           "error": null
         }
       ]
@@ -934,7 +934,7 @@
       "name": "recent-funding-rounds",
       "rail": "MPP on Tempo",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "bounded recent funding-news search — Brave Search (MPP on Tempo)",
@@ -944,9 +944,9 @@
           "url": "https://brave.mpp.paywithlocus.com/brave/news-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.035,
+          "livePriceUsd": 0.03675,
           "withinCap": true,
-          "latencyMs": 1030,
+          "latencyMs": 1035,
           "error": null
         }
       ]
@@ -955,7 +955,7 @@
       "name": "sales-prospecting",
       "rail": "MPP on Tempo",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "bounded ICP company search — Apollo (MPP on Tempo)",
@@ -965,9 +965,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/org-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 918,
+          "latencyMs": 927,
           "error": null
         },
         {
@@ -978,9 +978,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/people-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.005,
+          "livePriceUsd": 0.00525,
           "withinCap": true,
-          "latencyMs": 903,
+          "latencyMs": 935,
           "error": null
         },
         {
@@ -991,9 +991,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/people-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 924,
+          "latencyMs": 944,
           "error": null
         },
         {
@@ -1004,9 +1004,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/email-verifier",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 1017,
+          "latencyMs": 1160,
           "error": null
         },
         {
@@ -1017,9 +1017,9 @@
           "url": "https://hunter.mpp.paywithlocus.com/hunter/company-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.013,
+          "livePriceUsd": 0.01365,
           "withinCap": true,
-          "latencyMs": 993,
+          "latencyMs": 980,
           "error": null
         }
       ]
@@ -1028,7 +1028,7 @@
       "name": "scrapecreators",
       "rail": "mixed",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "Twitter/X profile — SELAT Twitter API (x402 via Circle Gateway)",
@@ -1040,7 +1040,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 943,
+          "latencyMs": 893,
           "error": null
         },
         {
@@ -1053,7 +1053,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 734,
+          "latencyMs": 761,
           "error": null
         },
         {
@@ -1066,7 +1066,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 748,
+          "latencyMs": 758,
           "error": null
         },
         {
@@ -1077,9 +1077,9 @@
           "url": "https://mpp.orthogonal.com/scrapecreators/v1/linkedin/profile?url=test",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.00188,
+          "livePriceUsd": 0.001974,
           "withinCap": true,
-          "latencyMs": 859,
+          "latencyMs": 852,
           "error": null
         },
         {
@@ -1090,9 +1090,9 @@
           "url": "https://mpp.orthogonal.com/scrapecreators/v1/linkedin/post?url=test",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.00188,
+          "livePriceUsd": 0.001974,
           "withinCap": true,
-          "latencyMs": 787,
+          "latencyMs": 840,
           "error": null
         },
         {
@@ -1103,9 +1103,9 @@
           "url": "https://mpp.orthogonal.com/scrapecreators/v1/linkedin/company?url=test",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.00188,
+          "livePriceUsd": 0.001974,
           "withinCap": true,
-          "latencyMs": 1877,
+          "latencyMs": 856,
           "error": null
         },
         {
@@ -1116,9 +1116,9 @@
           "url": "https://mpp.orthogonal.com/scrapecreators/v1/instagram/profile?handle=test&trim=true",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.00188,
+          "livePriceUsd": 0.001974,
           "withinCap": true,
-          "latencyMs": 892,
+          "latencyMs": 838,
           "error": null
         },
         {
@@ -1129,9 +1129,9 @@
           "url": "https://mpp.orthogonal.com/scrapecreators/v2/instagram/user/posts?handle=test&trim=true",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.00188,
+          "livePriceUsd": 0.001974,
           "withinCap": true,
-          "latencyMs": 867,
+          "latencyMs": 814,
           "error": null
         },
         {
@@ -1142,9 +1142,9 @@
           "url": "https://mpp.orthogonal.com/scrapecreators/v1/tiktok/profile?handle=test",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.00188,
+          "livePriceUsd": 0.001974,
           "withinCap": true,
-          "latencyMs": 905,
+          "latencyMs": 912,
           "error": null
         },
         {
@@ -1155,9 +1155,9 @@
           "url": "https://mpp.orthogonal.com/scrapecreators/v1/tiktok/search/hashtag?hashtag=test&region=test&trim=true",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.00188,
+          "livePriceUsd": 0.001974,
           "withinCap": true,
-          "latencyMs": 861,
+          "latencyMs": 849,
           "error": null
         },
         {
@@ -1168,9 +1168,9 @@
           "url": "https://mpp.orthogonal.com/scrapecreators/v1/tiktok/get-trending-feed?region=test&trim=true",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.00188,
+          "livePriceUsd": 0.001974,
           "withinCap": true,
-          "latencyMs": 775,
+          "latencyMs": 839,
           "error": null
         }
       ]
@@ -1179,7 +1179,7 @@
       "name": "self-evolving-agent",
       "rail": "mixed",
       "status": "degraded",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "Broad crypto social context - Otto KOL sentiment",
@@ -1189,9 +1189,9 @@
           "url": "https://x402.ottoai.services/kol-sentiment",
           "mode": "routed-x402",
           "reachable": true,
-          "livePriceUsd": 0.003,
+          "livePriceUsd": 0.00315,
           "withinCap": true,
-          "latencyMs": 1341,
+          "latencyMs": 1345,
           "error": null
         },
         {
@@ -1204,7 +1204,7 @@
           "reachable": false,
           "livePriceUsd": null,
           "withinCap": false,
-          "latencyMs": 877,
+          "latencyMs": 914,
           "error": "no x402 or MPP challenge detected at https://x402.ottoai.services/hyperliquid-market?asset=test"
         },
         {
@@ -1215,9 +1215,9 @@
           "url": "https://stabledomains.dev/api/check",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.01,
+          "livePriceUsd": 0.0105,
           "withinCap": true,
-          "latencyMs": 1212,
+          "latencyMs": 1268,
           "error": null
         }
       ]
@@ -1226,7 +1226,7 @@
       "name": "social-intel",
       "rail": "x402 via Circle Gateway",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "semantic web context — Exa search",
@@ -1238,7 +1238,7 @@
           "reachable": true,
           "livePriceUsd": 0.007,
           "withinCap": true,
-          "latencyMs": 1105,
+          "latencyMs": 959,
           "error": null
         },
         {
@@ -1249,9 +1249,9 @@
           "url": "https://x402.tavily.com/search",
           "mode": "routed-x402",
           "reachable": true,
-          "livePriceUsd": 0.01,
+          "livePriceUsd": 0.0105,
           "withinCap": true,
-          "latencyMs": 3801,
+          "latencyMs": 4601,
           "error": null
         }
       ]
@@ -1260,7 +1260,7 @@
       "name": "stock-direction-signals",
       "rail": "mixed",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "twitter chatter — SELAT-native advanced search (x402 via Circle Gateway)",
@@ -1272,7 +1272,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 775,
+          "latencyMs": 786,
           "error": null
         },
         {
@@ -1283,9 +1283,9 @@
           "url": "https://x402.ottoai.services/tradfi-data?symbol=test",
           "mode": "routed-x402",
           "reachable": true,
-          "livePriceUsd": 0.003,
+          "livePriceUsd": 0.00315,
           "withinCap": true,
-          "latencyMs": 1068,
+          "latencyMs": 1122,
           "error": null
         },
         {
@@ -1296,9 +1296,9 @@
           "url": "https://alphavantage.mpp.paywithlocus.com/alphavantage/global-quote",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 1023,
+          "latencyMs": 1214,
           "error": null
         },
         {
@@ -1309,9 +1309,9 @@
           "url": "https://alphavantage.mpp.paywithlocus.com/alphavantage/time-series-daily",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 981,
+          "latencyMs": 956,
           "error": null
         },
         {
@@ -1322,9 +1322,9 @@
           "url": "https://alphavantage.mpp.paywithlocus.com/alphavantage/rsi",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 920,
+          "latencyMs": 972,
           "error": null
         },
         {
@@ -1335,9 +1335,9 @@
           "url": "https://alphavantage.mpp.paywithlocus.com/alphavantage/macd",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 992,
+          "latencyMs": 928,
           "error": null
         },
         {
@@ -1348,9 +1348,9 @@
           "url": "https://alphavantage.mpp.paywithlocus.com/alphavantage/news-sentiment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 938,
+          "latencyMs": 932,
           "error": null
         },
         {
@@ -1361,9 +1361,9 @@
           "url": "https://alphavantage.mpp.paywithlocus.com/alphavantage/earnings",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.008,
+          "livePriceUsd": 0.0084,
           "withinCap": true,
-          "latencyMs": 1077,
+          "latencyMs": 939,
           "error": null
         },
         {
@@ -1374,9 +1374,9 @@
           "url": "https://pay.smartmoney.market/api/ticker/test",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.01,
+          "livePriceUsd": 0.0105,
           "withinCap": true,
-          "latencyMs": 1474,
+          "latencyMs": 3158,
           "error": null
         },
         {
@@ -1387,9 +1387,9 @@
           "url": "https://stableenrich.dev/api/reddit/search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.02,
+          "livePriceUsd": 0.021,
           "withinCap": true,
-          "latencyMs": 1072,
+          "latencyMs": 967,
           "error": null
         }
       ]
@@ -1398,7 +1398,7 @@
       "name": "twitter-research",
       "rail": "x402 via Circle Gateway",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "account profile — SELAT Twitter user/info (x402 via Circle Gateway)",
@@ -1410,7 +1410,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 767,
+          "latencyMs": 773,
           "error": null
         },
         {
@@ -1423,7 +1423,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 742,
+          "latencyMs": 761,
           "error": null
         },
         {
@@ -1436,7 +1436,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 747,
+          "latencyMs": 743,
           "error": null
         },
         {
@@ -1449,7 +1449,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 747,
+          "latencyMs": 748,
           "error": null
         },
         {
@@ -1462,7 +1462,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 761,
+          "latencyMs": 752,
           "error": null
         },
         {
@@ -1475,7 +1475,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 767,
+          "latencyMs": 771,
           "error": null
         },
         {
@@ -1488,7 +1488,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 744,
+          "latencyMs": 775,
           "error": null
         },
         {
@@ -1501,7 +1501,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 745,
+          "latencyMs": 774,
           "error": null
         },
         {
@@ -1514,7 +1514,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 745,
+          "latencyMs": 770,
           "error": null
         }
       ]
@@ -1523,7 +1523,7 @@
       "name": "vc-ai-infra-scout",
       "rail": "mixed",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "broad web discovery — Tavily advanced search for ${thesis} + startup/funding signals (x402 on Base)",
@@ -1533,9 +1533,9 @@
           "url": "https://x402.tavily.com/search",
           "mode": "routed-x402",
           "reachable": true,
-          "livePriceUsd": 0.01,
+          "livePriceUsd": 0.0105,
           "withinCap": true,
-          "latencyMs": 4167,
+          "latencyMs": 3926,
           "error": null
         },
         {
@@ -1546,9 +1546,9 @@
           "url": "https://parallelmpp.dev/api/search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.01,
+          "livePriceUsd": 0.0105,
           "withinCap": true,
-          "latencyMs": 5226,
+          "latencyMs": 4455,
           "error": null
         },
         {
@@ -1561,7 +1561,7 @@
           "reachable": true,
           "livePriceUsd": 0.007,
           "withinCap": true,
-          "latencyMs": 913,
+          "latencyMs": 950,
           "error": null
         },
         {
@@ -1574,7 +1574,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 759,
+          "latencyMs": 789,
           "error": null
         },
         {
@@ -1598,9 +1598,9 @@
           "url": "https://x402.tavily.com/search",
           "mode": "routed-x402",
           "reachable": true,
-          "livePriceUsd": 0.01,
+          "livePriceUsd": 0.0105,
           "withinCap": true,
-          "latencyMs": 3741,
+          "latencyMs": 4001,
           "error": null
         },
         {
@@ -1613,7 +1613,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 893,
+          "latencyMs": 791,
           "error": null
         },
         {
@@ -1624,9 +1624,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/people-search",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.005,
+          "livePriceUsd": 0.00525,
           "withinCap": true,
-          "latencyMs": 1077,
+          "latencyMs": 1122,
           "error": null
         },
         {
@@ -1637,9 +1637,9 @@
           "url": "https://apollo.mpp.paywithlocus.com/apollo/org-enrichment",
           "mode": "routed-mpp",
           "reachable": true,
-          "livePriceUsd": 0.038,
+          "livePriceUsd": 0.0399,
           "withinCap": true,
-          "latencyMs": 950,
+          "latencyMs": 1273,
           "error": null
         }
       ]
@@ -1648,7 +1648,7 @@
       "name": "wallet-desk-brief",
       "rail": "x402 via Circle Gateway",
       "status": "ok",
-      "checkedAt": "2026-12-31T05:10:27.492Z",
+      "checkedAt": "2026-12-31T13:56:32.365Z",
       "steps": [
         {
           "label": "five-network token holdings — Alchemy tokens-by-wallet",
@@ -1660,7 +1660,7 @@
           "reachable": true,
           "livePriceUsd": 0.001,
           "withinCap": true,
-          "latencyMs": 753,
+          "latencyMs": 767,
           "error": null
         },
         {
@@ -1671,9 +1671,9 @@
           "url": "https://api.arkm.com/x402/intelligence/address",
           "mode": "routed-x402",
           "reachable": true,
-          "livePriceUsd": 0.2,
+          "livePriceUsd": 0.21,
           "withinCap": true,
-          "latencyMs": 912,
+          "latencyMs": 967,
           "error": null
         }
       ]
